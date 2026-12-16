@@ -1,0 +1,11 @@
+{
+    "launcher_version":  "2.1.0",
+    "released_at":  "2026-12-16",
+    "author":  "慢优",
+    "contact_qq":  "2055592558",
+    "notes":  "慢优启动器 v2.1.0 首发在线更新通道：集成 VODKA v0.7.6 紫色全屏中文 F10、DLSS 5 / Reflex 2 六线程高速运行库下载、Menyoo DX12 官方在线更新与无损修复、专属作者 QQ 水印栏与启动器秒级在线热更新！",
+    "patch_url_cdn":  "https://cdn.jsdelivr.net/gh/2055592558/MY@main/releases/launcher-patch-v2.1.0.zip",
+    "patch_url_github":  "https://raw.githubusercontent.com/2055592558/MY/main/releases/launcher-patch-v2.1.0.zip",
+    "patch_sha256":  "2915E38026F92A7DC650DB7B13E813479B9872A69D1D4F37E3A212778AA9FB4B",
+    "patch_size_bytes":  231244
+}
