@@ -1,9 +1,9 @@
 {
     "launcher_version":  "2.1.2",
     "released_at":  "2026-12-16",
-    "author":  "慢优",
+    "author":  "\u6162\u4f18",
     "contact_qq":  "2055592558",
-    "notes":  "修复国内部分宽带连不上 jsDelivr 误报「尚未上传 manifest.json」及 jsDelivr 缓存延迟问题（升级为 7 源国内实时直连，发版秒生效）；自动无损修复旧版解压乱码/丢失后缀的全部 10 张中文壁纸。",
+    "notes":  "\u4fee\u590d\u56fd\u5185\u90e8\u5206\u5bbd\u5e26\u8fde\u4e0d\u4e0a jsDelivr \u8bef\u62a5\u300c\u5c1a\u672a\u4e0a\u4f20 manifest.json\u300d\u53ca GBK \u7f16\u7801\u89e3\u6790\u5931\u8d25\u95ee\u9898\uff08\u5347\u7ea7\u4e3a 7 \u6e90\u56fd\u5185\u5b9e\u65f6\u76f4\u8fde\uff0c\u53d1\u7248\u79d2\u751f\u6548\uff09\uff1b\u81ea\u52a8\u65e0\u635f\u4fee\u590d\u65e7\u7248\u89e3\u538b\u4e71\u7801/\u4e22\u5931\u540e\u7f00\u7684\u5168\u90e8 10 \u5f20\u4e2d\u6587\u58c1\u7eb8\u3002",
     "patch_url_cdn":  "https://gh-proxy.com/https://raw.githubusercontent.com/2055592558/MY/main/releases/launcher-patch-v2.1.2.zip",
     "patch_url_github":  "https://github.com/2055592558/MY/releases/latest/download/launcher-patch-v2.1.2.zip",
     "patch_url_mirrors":  [
@@ -12,6 +12,6 @@
                               "https://fastly.jsdelivr.net/gh/2055592558/MY@main/releases/launcher-patch-v2.1.2.zip",
                               "https://raw.githubusercontent.com/2055592558/MY/main/releases/launcher-patch-v2.1.2.zip"
                           ],
-    "patch_sha256":  "BED057DFE939DDAD8141FA6B91246CEC86C5211A2259058CE4CCDB98CA9BE981",
-    "patch_size_bytes":  233121
+    "patch_sha256":  "37CCF65AD35ED3D09E507AF4E69A10D8F6965448A5F8519DEB19CDCF4DA73D5E",
+    "patch_size_bytes":  233196
 }
