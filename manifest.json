@@ -1,11 +1,17 @@
 {
-    "launcher_version":  "2.1.1",
+    "launcher_version":  "2.1.2",
     "released_at":  "2026-12-16",
     "author":  "慢优",
     "contact_qq":  "2055592558",
-    "notes":  "修复旧版整合包解压导致部分中文壁纸后缀丢失/乱码识别不到的问题（升级后启动器自动无损还原全部10张壁纸中文名）；修复ZIP中文名UTF-8标记；新增国内Fastly jsDelivr备用在线更新加速节点。",
-    "patch_url_cdn":  "https://cdn.jsdelivr.net/gh/2055592558/MY@main/releases/launcher-patch-v2.1.1.zip",
-    "patch_url_github":  "https://raw.githubusercontent.com/2055592558/MY/main/releases/launcher-patch-v2.1.1.zip",
-    "patch_sha256":  "124806E1157B221114FA3A831502DC11DA5D32D80227C1D0EF532B78438E3933",
-    "patch_size_bytes":  232430
+    "notes":  "修复国内部分宽带连不上 jsDelivr 误报「尚未上传 manifest.json」及 jsDelivr 缓存延迟问题（升级为 7 源国内实时直连，发版秒生效）；自动无损修复旧版解压乱码/丢失后缀的全部 10 张中文壁纸。",
+    "patch_url_cdn":  "https://gh-proxy.com/https://raw.githubusercontent.com/2055592558/MY/main/releases/launcher-patch-v2.1.2.zip",
+    "patch_url_github":  "https://github.com/2055592558/MY/releases/latest/download/launcher-patch-v2.1.2.zip",
+    "patch_url_mirrors":  [
+                              "https://testingcf.jsdelivr.net/gh/2055592558/MY@main/releases/launcher-patch-v2.1.2.zip",
+                              "https://cdn.jsdmirror.com/gh/2055592558/MY@main/releases/launcher-patch-v2.1.2.zip",
+                              "https://fastly.jsdelivr.net/gh/2055592558/MY@main/releases/launcher-patch-v2.1.2.zip",
+                              "https://raw.githubusercontent.com/2055592558/MY/main/releases/launcher-patch-v2.1.2.zip"
+                          ],
+    "patch_sha256":  "BED057DFE939DDAD8141FA6B91246CEC86C5211A2259058CE4CCDB98CA9BE981",
+    "patch_size_bytes":  233121
 }
